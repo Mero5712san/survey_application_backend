@@ -1,0 +1,17 @@
+{
+  "ApprovalWorkflow": {
+    "file": "routes\\generated-approvalworkflow.js",
+    "allowedFields": [
+      "approval_workflow_id",
+      "entity_type",
+      "entity_id",
+      "requested_by",
+      "approved_by",
+      "status",
+      "comments",
+      "requested_at",
+      "approved_at"
+    ],
+    "createdAt": "2026-03-17T03:47:53.199Z"
+  }
+}

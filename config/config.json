@@ -1,0 +1,32 @@
+{
+  "development": {
+    "username": "root",
+    "password": "mero5712",
+    "database": "survey_db",
+    "host": "localhost",
+    "dialect": "mysql",
+    "logging": false,
+    "migrations": "D:/survey/Backend/src/migrations",
+    "models": "D:/survey/Backend/src/models"
+  },
+  "test": {
+    "username": "root",
+    "password": "mero5712",
+    "database": "survey_db_test",
+    "host": "localhost",
+    "dialect": "mysql",
+    "logging": false,
+    "migrations": "D:/survey/Backend/src/migrations",
+    "models": "D:/survey/Backend/src/models"
+  },
+  "production": {
+    "username": "root",
+    "password": "mero5712",
+    "database": "survey_db_prod",
+    "host": "localhost",
+    "dialect": "mysql",
+    "logging": false,
+    "migrations": "D:/survey/Backend/src/migrations",
+    "models": "D:/survey/Backend/src/models"
+  }
+}
